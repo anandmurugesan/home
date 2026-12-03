@@ -70,9 +70,8 @@ capacity through reciprocity](https://www.dropbox.com/scl/fi/tvlghs2d19q10cnvkuy
 [*Demystifying causal inference*: Public Policy Applications with R](https://link.springer.com/book/10.1007/978-981-99-3905-3) (2023), with Vikram Dayal, Springer [Number of Accesses: >14K since 1 October 2023]
 
 ### Publications 
-[*Seeding hope*: Empirical Evidence on the Participatory Multiplier Effect in Central and Eastern Europe](https://www.sciencedirect.com/science/article/abs/pii/S2211464526001569) with [Tiziana Centofanti](https://people.ceu.edu/tiziana_centofanti), *Forthcoming, Environmental Development*
+[*Seeding hope*: Empirical Evidence on the Participatory Multiplier Effect in Central and Eastern Europe](https://www.sciencedirect.com/science/article/abs/pii/S2211464526001569) with [Tiziana Centofanti](https://people.ceu.edu/tiziana_centofanti), *Environmental Development*, March 2027
 [Replication files on Mendeley Data](https://data.mendeley.com/datasets/26csxs5kk2/1)
-
 
 [*Markets for Children*: International Adoption, ART, and U.S. Foster Care,](https://link.springer.com/article/10.1007/s11150-025-09811-3?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20251016&utm_content=10.1007/s11150-025-09811-3) with [Robert Innes](https://economics.ucmerced.edu/content/robert-innes) *Review of Economics of the Household*, October 2025
 
