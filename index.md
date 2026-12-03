@@ -71,7 +71,7 @@ capacity through reciprocity](https://www.dropbox.com/scl/fi/tvlghs2d19q10cnvkuy
 
 ### Publications 
 [*Seeding hope*: Empirical Evidence on the Participatory Multiplier Effect in Central and Eastern Europe](https://www.sciencedirect.com/science/article/abs/pii/S2211464526001569) with [Tiziana Centofanti](https://people.ceu.edu/tiziana_centofanti), *Forthcoming, Environmental Development*
-[Replication files for tables and graphs](https://www.dropbox.com/scl/fo/p12vlatn16yuiszmqn08j/ADg021n4HgJfTgj8DR_2dfk?rlkey=2y75ikwn6fncpthn8x0fds2kf&dl=0)
+[Replication files on Mendeley Data](https://data.mendeley.com/datasets/26csxs5kk2/1)
 
 
 [*Markets for Children*: International Adoption, ART, and U.S. Foster Care,](https://link.springer.com/article/10.1007/s11150-025-09811-3?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20251016&utm_content=10.1007/s11150-025-09811-3) with [Robert Innes](https://economics.ucmerced.edu/content/robert-innes) *Review of Economics of the Household*, October 2025
