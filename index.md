@@ -67,7 +67,7 @@ capacity through reciprocity](https://www.dropbox.com/scl/fi/tvlghs2d19q10cnvkuy
 
 ### Book 
 
-[*Demystifying causal inference*: Public Policy Applications with R](https://link.springer.com/book/10.1007/978-981-99-3905-3) (2023), with Vikram Dayal, Springer [Number of Accesses: >14K since 1 October 2023]
+[*Demystifying causal inference*: Public Policy Applications with R](https://link.springer.com/book/10.1007/978-981-99-3905-3) (2023), with Vikram Dayal, Springer [Number of Accesses: >15K since 1 October 2023]
 
 ### Publications 
 [*Seeding hope*: Empirical Evidence on the Participatory Multiplier Effect in Central and Eastern Europe](https://www.sciencedirect.com/science/article/abs/pii/S2211464526001569) with [Tiziana Centofanti](https://people.ceu.edu/tiziana_centofanti), *Environmental Development*, March 2027
